@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /tests/test-func-ignore-node
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /tests/test-func-ignore
+    schedule:
+      interval: daily
+
+  - package-ecosystem: npm
+    directory: /tests/test-node-func
+    schedule:
+      interval: daily
