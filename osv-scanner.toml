@@ -1,0 +1,79 @@
+[[IgnoredVulns]]
+id = "GHSA-2m5v-pch6-74hx"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-2mjp-6q6p-2qxm"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-35p6-xmwp-9g52"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-4992-7rv2-5pvq"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-8xcm-r25x-g524"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-9fm3-97px-rjf6"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-g8m3-5g58-fq7m"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-g9mf-h72j-4rw9"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-m8rv-5g2x-5cg5"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-p88m-4jfj-68fv"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-qrxm-fqhp-jwvm"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-r53p-7pc4-xj5r"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-v3r7-h72x-cjcm"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-v9p9-hfj2-hcw8"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-vrm6-8vpv-qv8q"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-vxpw-j846-p89q"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-gxm5-99cw-xjw9"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-x8mw-p69m-v3mx"
+reason = "undici (via @actions/http-client) is only used for proxy support; fetch/WebSocket/multipart code is never called"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch (via archiver) only runs with a fixed internal pattern, never user input"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "minimatch (via archiver) only runs with a fixed internal pattern, never user input"

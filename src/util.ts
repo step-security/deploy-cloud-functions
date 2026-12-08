@@ -87,7 +87,7 @@ export async function zipDir(
 
   return new Promise((resolve, reject) => {
     // Initialize archive
-    const archive = Archiver.create('zip', { zlib: { level: 7 } });
+    const archive = new Archiver.ZipArchive({ zlib: { level: 7 } });
     archive.on('entry', (entry) => {
       // For some reason, TypeScript complains if this guard is outside the
       // closure. It would be more performant just not create this listener, but
